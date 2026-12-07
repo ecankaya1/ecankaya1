@@ -25,6 +25,7 @@ My journey in the IT field has led me to develop a passion for cybersecurity, an
 <div>
 <img src="https://img.shields.io/badge/-Azure%20Fundamentals-0078D4?style=for-the-badge&logo=Microsoft-Azure&logoColor=white" />
 <img src="https://img.shields.io/badge/Level%203%20NVQ-ICT%20(Digital%20Communications)-blueviolet?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CCNA-Cisco%20Certified%20Network%20Associate-blue?style=for-the-badge" />
 </div>
 
 ## Projects
