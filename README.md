@@ -8,7 +8,7 @@ I am a Communications & Informations Systems Specialist in the Royal Navy with a
 ## Objective
 
 
-My journey in the IT field has led me to develop a passion for cybersecurity, and I am eager to learn new skills & gain extra experience by building projects to help my transition into an IT role after leaving the Navy.
+My journey in the IT field has led me to develop a passion for the craft, and I am eager to learn new skills & gain extra experience by building projects to help my transition into an IT role after leaving the Navy.
 
 
 ## Skills
